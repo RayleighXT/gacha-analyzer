@@ -1,0 +1,11 @@
+# 忽略原始数据 
+data/raw_*.json 
+data/*_private.json 
+ 
+# 忽略密钥 
+.env 
+*.key 
+ 
+# Python 
+__pycache__/ 
+*.pyc 
